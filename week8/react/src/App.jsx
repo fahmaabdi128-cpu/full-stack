@@ -1,31 +1,31 @@
-// App.jsx
-import { useState } from "react";      // keep this if it was already there
-import "./App.css";                     // your CSS file
-import StudentCard from "./StudentCard"; // import your component
+import StudentProfile from "./StudentProfile";
 
 function App() {
   return (
     <div>
-      <h1>Student List</h1>
-
-      <StudentCard 
-        name="Amina Ali"
+      <StudentProfile
+        name="Amina Yusuf"
         course="Software Engineering"
-        age={20}
-      />
-
-      <StudentCard 
-        name="John Mwangi"
-        course="Computer Science"
         age={22}
+        city="Nairobi"
+        isGraduated={false}
       />
 
-      <StudentCard 
-        name="Fatima Hassan"
+      <StudentProfile
+        name="Ali Hassan"
+        course="Computer Science"
+        age={25}
+        city="Mombasa"
+        isGraduated={true}
+      />
+
+      <StudentProfile
+        name="Zahra Ahmed"
         course="Information Technology"
-        age={19}
+        age={20}
+        city="Kisumu"
+        isGraduated={false}
       />
-
     </div>
   );
 }
